@@ -1,0 +1,7 @@
+imgs/**
+samples/**
+.history/**
+imgs_old/**
+*.pyc
+.idea/**
+output.png
